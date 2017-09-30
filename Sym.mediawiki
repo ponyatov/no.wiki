@@ -1,0 +1,14 @@
+Sym is base class used for all data storage in [[Interpreter]].
+
+This class is specially data representation element: <code><T:V></code> pair
+
+'''String is universal data representation''' ''so any data can be represented with strings''.
+
+<code>string tag</code> tag/class marker , describes type of data element. 
+
+So we can differ <code>number:12 + number:34</code> and <code>string:12 + string:34</code> and [[eval]]uate them into <code>46</code> or <code>1234</code>.
+
+<code>string val</code> is element value, specific to tag
+
+== [[Primitive|Primitive types]] ==
+== [[Container|Container types]] ==
