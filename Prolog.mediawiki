@@ -1,1 +1,5 @@
-[https://en.wikipedia.org/wiki/Prolog wiki] Prolog is logic programming languages uses negation clauses and [[backtracking]]
+Prolog is logic programming languages uses negation clauses and [[backtracking]]
+
+* [https://en.wikipedia.org/wiki/Prolog wiki] 
+* [http://www.learnprolognow.org/index.php Learn Prolog Now!]
+* [[YieldProlog]]
