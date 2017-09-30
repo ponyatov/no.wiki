@@ -1,1 +1,0 @@
-[http://yieldprolog.sourceforge.net/]

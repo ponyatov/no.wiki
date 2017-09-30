@@ -1,0 +1,3 @@
+YP method uses <code>yield</code> keyword and [[generator function]]s available in some programming languages (Python, C#,..) for making tiny [[Prolog]] system, and doing inference works on top of graph database.
+
+[http://yieldprolog.sourceforge.net/]
