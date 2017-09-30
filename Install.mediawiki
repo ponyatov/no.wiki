@@ -2,7 +2,7 @@
 $ cd ~
 $ git clone -o gh https://github.com/ponyatov/no.git
 $ cd no
-$ make 
+$ make install
 </source>
 
 == Prerequisites ==
@@ -15,8 +15,8 @@ $ make
 
 == Java ==
 
-* [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html JDK8]
-* [[JAVA_HOME]] must be configured to JDK installed path
+* Download installer from [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html JDK8] and install [[JDK]] into <code>~/jdk-8...</code> / <code>D:\Java\jdk8</code>
+* [[JAVA_HOME]] must be configured to [[JDK]] installed path
 * add <code>JAVA_HOME/bin</code> to <code>PATH</code>
 
 == Windows ==
