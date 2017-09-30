@@ -9,3 +9,5 @@ This is program template with some hints can be used in any programming project.
 * [[FVM]] Forth Virtual Machine as base of guest exokernel OS works on top of mainstream OSes
 * [[Makefile]] sample for projects build controlled by <code>[mingw32-]make</code>
 * [[LaTeX]] manual compiling and templates as printable documentation PDF
+
+=== [[Install]] ==
