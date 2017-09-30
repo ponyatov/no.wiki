@@ -3,5 +3,5 @@ GNU toolchain is program package includes:
 * [[ld]] linker, 
 * [[as]] assembler and 
 * [[objdump]], [[hexdump]], [[strip]],... binary object files manipulation tools (dump, ELF format split/compose)
-* [[lex|flex]/[[yacc|bison]] for writing [[parser]]s
+* [[lex|flex]]/[[yacc|bison]] for writing [[parser]]s
 * [[make]] utillity uses [[Makefile]] to build and manage your projects
