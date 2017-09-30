@@ -1,0 +1,1 @@
+If you use command line working with your projects, it is usable to use tiny batch file starts [https://vim.sourceforge.io/download.php (g)vim]
