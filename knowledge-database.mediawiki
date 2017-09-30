@@ -1,0 +1,5 @@
+In this project you can see sample knowledge base system targetted for 
+* [[personal planning]]
+* [[computer aided learnining]]
+
+This system uses [[neo4j]] graph database as storage and query backend, and [[inference]] engine written using [[YieldProlog]] method
