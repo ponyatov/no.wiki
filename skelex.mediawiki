@@ -1,7 +1,7 @@
 = Lexical Program Skeleton =
 
 Files:
-* [src.src] sample script used for [[parser]]/[[Interpreter]] tests
+* [src.src] sample script used for [[parser]]/[[Interpreter|interpreter]] tests
 * [log.log] test logs
 * [ypp.ypp] [[parser]]
 * [lpp.lpp] [[lexer]]
