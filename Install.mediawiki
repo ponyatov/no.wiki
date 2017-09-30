@@ -1,0 +1,13 @@
+== Prerequisites ==
+
+* [[git]]
+* [[make]]
+* [[GNU toolchain]]
+* [[JavaSE]]
+* [[Python]] 2.7
+
+== Windows ==
+
+== Linux ==
+
+<code>$ sudo apt install make git g++ flex bison python </code>
