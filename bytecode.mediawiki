@@ -1,0 +1,5 @@
+Bytecode ([https://en.wikipedia.org/wiki/Bytecode wiki]) is powerful method to make your code '''really portable'''. Java did not do it in real, but try to do it.
+
+So we can make '''really tiny''' [[virtual machine]] written in C or even assembly, or maybe Java for your Android phone, and run your programs anywhere from modern server till microcontroller with few Kb of RAM.
+
+We even go further making cloud virtual machine able to run programs in distributed computing networks. It will be really great to make some [[SmallTalk]]-like [[live object system]] able to work on cluster.
