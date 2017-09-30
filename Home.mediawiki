@@ -5,3 +5,5 @@ This is program template with some hints can be used in any programming project.
 * [[skelex]] lexical program skeleton written in C++ using flex/bison generated [[parser]]
 * [[neo4j]] as data storage 
 * [[knowledge database]] system with [[inference]]
+* AST-based [[Interpreter]] 
+* [[FVM]] Forth Virtual Machine as base of guest exokernel OS works on top of mainstream OSes
