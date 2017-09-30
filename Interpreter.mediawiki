@@ -1,10 +1,12 @@
-= SomeScript interprter =
+= SomeScript interpreter =
 
 This project includes programming language interpreter (script engine) with
 * pythonic syntax
 * [[AST]]-based interpretation '''without [[bytecode]]'''
 * [[reflection]] in-kernel support for program autogeneration and [[program transformation|transformation]] (some sort of [[homoiconicity]])
+* [[parallel]] and [[distributed]] computing elements: multitasking and synchronization, [[dataflow]] programming, cloud management.
+* [[knowledge database]] specific functions: [[graph]] processing, logic programming and [[inference]]
 
 == Why AST vs bytecode ==
 
-SomeScript was designed as language with deep [[reflection]] support, so compiling source code or intermediate [[AST]] into [[bytecode]] is ''waste step''
+SomeScript was designed as language with deep [[reflection]] and [[program transformation]] support, so compiling source code or intermediate [[AST]] into [[bytecode]] is ''waste step''
