@@ -1,3 +1,10 @@
+<source>
+$ cd ~
+$ git clone -o gh https://github.com/ponyatov/no.git
+$ cd no
+$ make 
+</source>
+
 == Prerequisites ==
 
 * [[git]]
@@ -6,12 +13,11 @@
 * [[JavaSE]]
 * [[Python]] 2.7
 
-<source>
-$ cd ~
-$ git clone -o gh https://github.com/ponyatov/no.git
-$ cd no
-$ make 
-</source>
+== Java ==
+
+* [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html JDK8]
+* [[JAVA_HOME]] must be configured to JDK installed path
+* add <code>JAVA_HOME/bin</code> to <code>PATH</code>
 
 == Windows ==
 
