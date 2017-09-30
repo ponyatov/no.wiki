@@ -1,0 +1,3 @@
+= Java Runtime Environment =
+
+JRE in runtime system must be installed on every client/node on which you want to execute any [[Java]] compiled software
