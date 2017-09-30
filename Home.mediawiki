@@ -1,0 +1,7 @@
+= Program does nothing =
+
+This is program template with some hints can be used in any programming project.
+
+* [[skelex]] lexical program skeleton written in C++ using flex/bison generated [[parser]]
+* [[neo4j]] as data storage 
+* [[knowledge database]] system with [[inference]]
