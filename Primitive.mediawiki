@@ -1,0 +1,9 @@
+Primitive types is most simple elements in programmings:
+
+* [[symbol]] <code>sym:</code> is used for labels, identifiers, and unique keys (can be used as keys in [[knowledge base]]s)
+* [[number]] <code>num:</code> can have variants: integer, floating point, fixed point (must be used for money computations), complex numbers, [https://en.wikipedia.org/wiki/Arbitrary-precision_arithmetic arbitrary precision arithmetic],...
+* [[string]] <code>str:</code> is universal data type, but usually used for text data
+<br>
+Some of these types are always supported by computers at the hardware level.
+
+In computer science and programming we can do only privitive symbol, number as string and some sort of [[Container|container]] (lists is most known) to do everything.
