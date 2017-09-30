@@ -6,7 +6,16 @@
 * [[JavaSE]]
 * [[Python]] 2.7
 
+<source>
+$ cd ~
+$ git clone -o gh https://github.com/ponyatov/no.git
+$ cd no
+$ make 
+</source>
+
 == Windows ==
+
+Replace all <code>make</code> commands with <code>mingw32-make</code>
 
 == Linux ==
 
