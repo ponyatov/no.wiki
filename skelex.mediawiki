@@ -1,13 +1,13 @@
 = Lexical Program Skeleton =
 
 Files:
-* [src.src] sample script used for [[parser]]/[[Interpreter|interpreter]] tests
-* [log.log] test logs
-* [ypp.ypp] [[parser]]
-* [lpp.lpp] [[lexer]]
-* [hpp.hpp] [[heaaders]]
-* [cpp.cpp] [[C++ code]]
+* [https://github.com/ponyatov/no/raw/master/src.src src.src] sample script used for [[parser]]/[[Interpreter|interpreter]] tests
+* '''log.log''' test logs
+* [https://github.com/ponyatov/no/raw/master/ypp.ypp ypp.ypp] [[parser]]
+* [https://github.com/ponyatov/no/raw/master/lpp.lpp lpp.lpp] [[lexer]]
+* [https://github.com/ponyatov/no/raw/master/hpp.hpp hpp.hpp] [[heaaders]]
+* [https://github.com/ponyatov/no/raw/master/cpp.cpp cpp.cpp] [[C++ code]]
 * [[Makefile]]
-* [rc.rc] [[(g)vim helper]] for Unix/Linux
-* [bat.bat] [[(g)vim helper]] for Windows
-* [.gitignore] predefined set of github-ignored files
+* [https://github.com/ponyatov/no/raw/master/rc.rc rc.rc] [[(g)vim helper]] for Unix/Linux
+* [https://github.com/ponyatov/no/raw/master/bat.bat bat.bat] [[(g)vim helper]] for Windows
+* [https://github.com/ponyatov/no/raw/master/.gitignore .gitignore] predefined set of github-ignored files
