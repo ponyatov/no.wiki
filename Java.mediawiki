@@ -12,3 +12,9 @@ Cons:
 * huge runtime
 * most ugly syntax comparing to all C-like languages
 * lot of '''commercial''' paid libraries
+
+=== Required for ===
+
+[[Eclipse]] IDE
+[[neo4j]] graph database
+
