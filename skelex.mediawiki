@@ -1,0 +1,13 @@
+= Lexical Program Skeleton =
+
+Files:
+* [src.src] sample script used for [[parser]]/[[Interpreter]] tests
+* [log.log] test logs
+* [ypp.ypp] [[parser]]
+* [lpp.lpp] [[lexer]]
+* [hpp.hpp] [[heaaders]]
+* [cpp.cpp] [[C++ code]]
+* [[Makefile]]
+* [rc.rc] [[(g)vim helper]] for Unix/Linux
+* [bat.bat] [[(g)vim helper]] for Windows
+* [.gitignore] predefined set of github-ignored files
