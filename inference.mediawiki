@@ -1,3 +1,3 @@
 Inference is process of computational 
-* creation of new knowledge using existing knowledge (forward chaining)
+* creation of new knowledge using existing knowledge ([[forward chaining]])
 * execute queries using logic programming and negation solving ([[backtracking]] inference)
