@@ -1,1 +1,3 @@
 '''lex''' and modern '''flex''' tool included in lot of OS Unix/Linux distributions and [[GNU toolchain]] as standard part
+
+'''lex''' is a ''lexer generator'' tool converts set of [[regexp]]s/code rules into C(++) code con be easy compiled into your program to split text [[input stream]] into individual [[token]]s stream.
