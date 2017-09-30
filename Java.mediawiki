@@ -15,6 +15,6 @@ Cons:
 
 === Required for ===
 
-[[Eclipse]] IDE
-[[neo4j]] graph database
+* [[Eclipse]] IDE
+* [[neo4j]] graph database
 
