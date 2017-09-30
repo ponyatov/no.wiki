@@ -1,0 +1,1 @@
+[https://en.wikipedia.org/wiki/Prolog wiki] Prolog is logic programming languages uses negation clauses and [[backtracking]]
